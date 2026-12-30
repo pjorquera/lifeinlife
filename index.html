@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Life in Life</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="view" aria-label="Game of Life simulation. Scroll to zoom in or out, drag to move around."></canvas>
+<p id="loading">Preparing the metapixels…</p>
+
+<dl id="hud">
+  <div><dt>Generation</dt><dd id="generation">0</dd></div>
+  <div><dt>Giant Life generation</dt><dd id="metageneration">0</dd></div>
+  <div><dt>Scale</dt><dd id="scale"></dd></div>
+</dl>
+<p id="hint">Scroll to zoom out or press “World”: these cells are part of a giant cell.</p>
+
+<div id="controls">
+  <div class="group" role="group" aria-label="Go to a scale">
+    <button data-go="cells">Cells</button>
+    <button data-go="metapixel">Metapixel</button>
+    <button data-go="world">World</button>
+  </div>
+  <div class="group">
+    <button id="play">Pause</button>
+    <button id="step">Step</button>
+    <button id="reset">Restart</button>
+  </div>
+  <label>Speed <input id="speed" type="range" min="-5" max="4" step="1" value="0"> <output id="rate"></output></label>
+  <label>Scene <select id="scene"></select></label>
+</div>
+
+<script src="src/engine.js"></script>
+<script src="src/metapixel.js"></script>
+<script src="src/world.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
