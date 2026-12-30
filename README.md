@@ -3,9 +3,11 @@
 Conway's Game of Life (B3/S23) running another Game of Life. Up close you see ordinary cells;
 as you zoom out, giant cells appear that are born and die by the same rules.
 
+**[Live demo](https://pjorquera.github.io/lifeinlife/)** (or [start zoomed out](https://pjorquera.github.io/lifeinlife/#world))
+
 ![Zooming out from a few cells to a glider made of giant cells](docs/demo.gif)
 
-Open `index.html` in your browser. It needs no server and no dependencies.
+To run it locally, open `index.html` in your browser. It needs no server and no dependencies.
 
 ## Controls
 
