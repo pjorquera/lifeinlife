@@ -1,5 +1,7 @@
 # Life in Life
 
+[![Tests](https://github.com/pjorquera/lifeinlife/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/pjorquera/lifeinlife/actions/workflows/test.yml)
+
 Conway's Game of Life (B3/S23) running another Game of Life. Up close you see ordinary cells;
 as you zoom out, giant cells appear that are born and die by the same rules.
 
